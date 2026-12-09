@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais dos vídeos · AgroSyntese</title>
+<meta name="description" content="Resumo de cada vídeo do @agrosyntese, com a fonte: FRAC, IRAC e HRAC, mistura de tanque, ferrugem, manchas na folha, lagartas e plantas daninhas.">
+<meta property="og:title" content="Materiais dos vídeos · AgroSyntese">
+<meta property="og:description" content="O resumo de cada vídeo, com a fonte. Por Victor Galvão, Engenheiro Agrônomo.">
+<meta property="og:image" content="https://agrosyntese.github.io/materiais/topo.jpg">
+<meta property="og:url" content="https://agrosyntese.github.io/materiais/">
+<link rel="canonical" href="https://agrosyntese.github.io/materiais/">
+<link rel="icon" href="logo.png">
+<meta name="theme-color" content="#0B2730">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+<style>
+  /* Visual do R03 V2: foto real, azul-petróleo, letra branca com destaque em verde, tarja reta. Sem cartão arredondado nem fundo branco. */
+  :root { --fundo:#0B2730; --navy:#071C22; --linha:#2B4F5A; --claro:#D5E1E4; --verde:#6CC93A; --caneta:#E0402B; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--fundo); color:#fff; font:400 17px/1.6 Inter, Arial, Helvetica, sans-serif; -webkit-text-size-adjust:100%; }
+  a { color:var(--verde); }
+  .topo { position:relative; min-height:64vh; display:flex; flex-direction:column; justify-content:flex-end; padding:28px max(22px, calc((100% - 716px) / 2)) 30px;
+          background:linear-gradient(180deg, rgba(7,28,34,.35) 0%, rgba(7,28,34,.55) 45%, var(--fundo) 100%), url(topo.jpg) center/cover no-repeat; }
+  .topo img.logo { position:absolute; top:22px; left:max(22px, calc((100% - 716px) / 2)); width:170px; height:auto; }
+  h1 { font:800 clamp(34px, 9vw, 58px)/1.05 Montserrat, Arial, sans-serif; margin:0 0 14px; letter-spacing:-.5px; }
+  h1 em, h2 em { font-style:normal; color:var(--verde); }
+  .tarja { display:inline-block; background:var(--navy); border-left:5px solid var(--verde); padding:8px 14px; margin:0 0 14px; font-weight:700; }
+  .tarja small { display:block; font-weight:400; color:var(--claro); font-size:14px; }
+  .topo p { margin:0; color:var(--claro); max-width:620px; }
+  main, footer { max-width:760px; margin:0 auto; padding:0 22px; }
+  nav { padding:22px 0 6px; border-bottom:1px solid var(--linha); }
+  nav b { display:block; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--claro); margin-bottom:10px; }
+  nav a { display:inline-block; margin:0 6px 10px 0; padding:7px 12px; border:1px solid var(--linha); color:#fff; text-decoration:none; font-size:15px; }
+  nav a:hover, nav a:focus { border-color:var(--verde); }
+  section { padding:34px 0 30px; border-bottom:1px solid var(--linha); scroll-margin-top:12px; }
+  .rotulo { font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--verde); font-weight:700; }
+  h2 { font:800 clamp(25px, 6.4vw, 36px)/1.12 Montserrat, Arial, sans-serif; margin:6px 0 14px; }
+  ul { padding-left:20px; margin:0 0 16px; }
+  li { margin-bottom:10px; }
+  li::marker { color:var(--verde); }
+  strong { color:#fff; }
+  .campo { background:var(--navy); border-left:5px solid var(--caneta); padding:12px 16px; margin:0 0 16px; }
+  .campo b { color:var(--caneta); text-transform:uppercase; font-size:13px; letter-spacing:1.2px; display:block; }
+  .links { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  .links a { padding:9px 14px; background:var(--verde); color:var(--navy); font-weight:700; text-decoration:none; font-size:15px; }
+  .links a.sec { background:transparent; color:#fff; border:1px solid var(--linha); font-weight:600; }
+  .fonte { font-size:14px; color:var(--claro); margin:0; }
+  .fonte a { color:var(--claro); }
+  .chamada { padding:38px 0 10px; }
+  .chamada h2 { margin-top:0; }
+  .chamada p { color:var(--claro); }
+  .botao { display:inline-block; padding:14px 22px; background:var(--verde); color:var(--navy); font-weight:800; text-decoration:none; font-size:18px; margin:6px 0 18px; }
+  footer { padding:24px 22px 46px; color:var(--claro); font-size:14px; }
+  footer .slogan { font:800 20px Montserrat, Arial, sans-serif; color:#fff; margin:16px 0 6px; }
+  footer .slogan em { font-style:normal; color:var(--verde); }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <img class="logo" src="logo.png" alt="AgroSyntese" width="170" height="47">
+  <h1>Materiais<br><em>dos vídeos</em></h1>
+  <div class="tarja">Victor Galvão<small>Engenheiro Agrônomo · @agrosyntese</small></div>
+  <p>O resumo de cada vídeo, com a fonte de cada número. Escolha o tema.</p>
+</header>
+
+<main>
+<nav aria-label="Temas">
+  <b>Temas</b>
+  <a href="#buva-amargoso">Buva × capim-amargoso</a>
+  <a href="#manchas">Mancha na folha</a>
+  <a href="#ferrugem">Ferrugem da soja</a>
+  <a href="#lagartas">Lagartas</a>
+  <a href="#mistura">Mistura de tanque</a>
+  <a href="#frac-irac-hrac">FRAC, IRAC e HRAC</a>
+  <a href="#resistencia">Resistência</a>
+</nav>
+
+<section id="buva-amargoso">
+  <div class="rotulo">Plantas daninhas</div>
+  <h2>Buva ou capim-amargoso? <em>Nome e fase primeiro</em></h2>
+  <ul>
+    <li><strong>Folha larga ou capim.</strong> A buva é folha larga; o capim-amargoso é gramínea. Muito herbicida é seletivo: o de capim não pega a buva, e o de folha larga não pega o capim.</li>
+    <li><strong>A buva se espalha por semente.</strong> Uma planta de <i>Conyza bonariensis</i> produz cerca de 110 mil sementes; a <i>C. canadensis</i>, de 135 a 200 mil. O vento leva longe. Quanto menor a planta, mais fácil o controle.</li>
+    <li><strong>O capim-amargoso é perene.</strong> Por volta de 40 a 45 dias ele já forma rizoma, a reserva embaixo da touceira. Depois disso a parte de cima morre e ele rebrota de baixo.</li>
+    <li><strong>Resistência.</strong> As duas têm populações resistentes ao glifosato no Brasil. No Paraná há buva com resistência a cinco mecanismos de ação.</li>
+  </ul>
+  <div class="campo"><b>No campo</b>Cava e olha a touceira do amargoso: tem rizoma? Então não é mais planta nova, e o manejo muda.</div>
+  <div class="links">
+    <a href="https://agrosyntese.com.br/o-que-e-hrac">O que é HRAC</a>
+  </div>
+  <p class="fonte">Fontes: livro <i>Buva</i> (Embrapa/UEM), p. 12–13 · Embrapa, Comunicado Técnico 180/2012 · International Herbicide-Resistant Weed Database (registros do Brasil de 2005, 2008 e 2017).</p>
+</section>
+
+<section id="manchas">
+  <div class="rotulo">Diagnóstico</div>
+  <h2>Nem toda mancha na folha <em>é doença</em></h2>
+  <ul>
+    <li><strong>Três causas possíveis</strong> para a mesma mancha: deficiência nutricional, fitotoxicidade de um produto ou um patógeno. A cor sozinha não fecha o diagnóstico.</li>
+    <li><strong>Olhe em qual folha começa.</strong> Nutriente que a planta redistribui (N, P, K, Mg) falta primeiro nas folhas velhas. Os pouco móveis (S, Cu, Fe, Mn, Zn) e os quase imóveis (Ca, B) aparecem mais nas folhas novas.</li>
+    <li><strong>Olhe a distribuição.</strong> Na borda ou no meio da folha? Na planta toda ou numa parte? Deficiência segue um gradiente e costuma ser simétrica em folhas da mesma idade.</li>
+    <li><strong>Olhe o histórico.</strong> O que foi aplicado na área, e quando? A mancha apareceu depois de uma aplicação?</li>
+  </ul>
+  <div class="links">
+    <a href="https://www.instagram.com/reel/Dgs-STwAWFW/">Ver o vídeo</a>
+    <a class="sec" href="https://youtu.be/Y8nGJmMNUrg">No YouTube</a>
+  </div>
+  <p class="fonte">Fonte: <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1122028/1/CT-49-2020.pdf">Embrapa Agropecuária Oeste, Circular Técnica 49 (2020)</a>, mobilidade dos nutrientes e gradiente dos sintomas.</p>
+</section>
+
+<section id="ferrugem">
+  <div class="rotulo">Doenças</div>
+  <h2>Ferrugem da soja e o <em>triângulo da doença</em></h2>
+  <ul>
+    <li><strong>Três lados:</strong> planta suscetível, patógeno e clima favorável. Se falta um, a doença não se instala.</li>
+    <li><strong>Clima.</strong> O esporo precisa de cerca de 6 horas de folha molhada para infectar; a faixa ótima é de 15 a 25 °C. Orvalho de madrugada e chuva seguida fecham esse lado.</li>
+    <li><strong>Patógeno.</strong> O esporo viaja longe com o vento, mas o fungo só vive em planta viva. Na entressafra ele se segura principalmente na soja guaxa. Por isso existe o vazio sanitário: pelo menos 90 dias sem soja viva.</li>
+    <li><strong>Tempo.</strong> Quem planta tarde recebe o esporo que já se multiplicou nas lavouras vizinhas.</li>
+    <li><strong>Manejo.</strong> Cultivar mais resistente, vazio respeitado, plantio no início da janela e monitoramento. O fungicida entra antes da doença se instalar, alternando os grupos.</li>
+  </ul>
+  <div class="campo"><b>No campo</b>Olhe o baixeiro: a ferrugem costuma começar nas folhas de baixo, com pontinhos no verso da folha.</div>
+  <div class="links">
+    <a href="https://youtu.be/IOjXZbhkVlM">Ver o vídeo</a>
+    <a class="sec" href="https://agrosyntese.com.br/o-que-e-frac">O que é FRAC</a>
+  </div>
+  <p class="fonte">Fontes: <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1122923/1/DOC-428.pdf">Embrapa Soja, Documentos 428 (2020)</a> · MAPA, Portaria SDA 1.124/2024 (vazio sanitário).</p>
+</section>
+
+<section id="lagartas">
+  <div class="rotulo">Pragas</div>
+  <h2>Duas lagartas iguais? <em>Olhe de novo</em></h2>
+  <ul>
+    <li><strong>A cor engana.</strong> O que separa uma espécie da outra está na forma: cabeça, linhas e pontos do corpo.</li>
+    <li><strong>Lagarta-do-cartucho</strong> (<i>Spodoptera frugiperda</i>): marca em "Y" invertido na cabeça, três linhas claras no dorso e pontos pretos no corpo. Bem desenvolvida, mede cerca de 5 cm.</li>
+    <li><strong>Antes de decidir</strong>, confira três coisas: a espécie, a fase de desenvolvimento e a cultura. Nem todo inseto da lavoura é praga.</li>
+  </ul>
+  <div class="links">
+    <a href="https://www.instagram.com/reel/Dgiv3PZxbGD/">Ver o vídeo</a>
+    <a class="sec" href="https://youtu.be/tQWhqwLjlB0">No YouTube</a>
+    <a class="sec" href="https://agrosyntese.com.br/o-que-e-irac">O que é IRAC</a>
+  </div>
+  <p class="fonte">Fonte: <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/903701/1/alagartadocartucho.pdf">Embrapa Clima Temperado, "A lagarta-do-cartucho"</a>.</p>
+</section>
+
+<section id="mistura">
+  <div class="rotulo">Tecnologia de aplicação</div>
+  <h2>Mistura de tanque: <em>a ordem importa</em></h2>
+  <ul>
+    <li><strong>Formulação.</strong> Pó molhável (WP) e suspensão concentrada (SC) são partículas sólidas: sem agitação, vão para o fundo. O concentrado emulsionável (EC) vira gotinha de óleo e, parado, pode separar.</li>
+    <li><strong>Ordem.</strong> Primeiro vale a bula. Na falta dela, a norma técnica sugere: sólidos (WG, WP), suspensões (SC), solúveis (SL) e, por último, os à base de óleo (EC). Comece com pelo menos metade da água e a agitação ligada. Não é a única ordem: em outras tabelas os solúveis mudam de lugar.</li>
+    <li><strong>Teste da garrafa.</strong> Combinação nova? Mesma proporção da calda numa garrafa PET, com EPI. Grumo, borra no fundo ou camada separada: não vai para o tanque. Passar no teste não garante que a mistura funcione no campo.</li>
+    <li><strong>Confira o grupo.</strong> Dois produtos com o mesmo grupo na bula são o mesmo modo de ação duas vezes. E o grupo não diz se a mistura é compatível.</li>
+  </ul>
+  <div class="links">
+    <a href="https://www.instagram.com/p/Dgh-fxyDcdd/">Ver o carrossel</a>
+    <a class="sec" href="https://youtube.com/shorts/TmcxUo_azPk">Vídeo no YouTube</a>
+  </div>
+  <p class="fonte">Fontes: bula do produto · ABNT NBR 13875 (ordem e volume de água) · ficha técnica de mistura de tanque do AgroSyntese.</p>
+</section>
+
+<section id="frac-irac-hrac">
+  <div class="rotulo">Bula</div>
+  <h2>FRAC, IRAC e HRAC: <em>o número da bula</em></h2>
+  <ul>
+    <li><strong>O número na bula é o grupo do modo de ação.</strong> FRAC para fungicidas, IRAC para inseticidas e acaricidas, HRAC para herbicidas.</li>
+    <li><strong>Trocou de marca não é trocar de grupo.</strong> Duas marcas com o mesmo número atacam o mesmo alvo. Para rodar de verdade, troque o número.</li>
+    <li><strong>O 3 do FRAC não é o 3 do HRAC.</strong> Cada comitê tem a sua tabela: o grupo 3 do FRAC são os triazóis (DMI); o grupo 3 do HRAC são herbicidas que travam a divisão celular. Compare número só dentro da mesma tabela.</li>
+  </ul>
+  <div class="links">
+    <a href="https://youtu.be/Pzic3Az--5Q">Vídeo completo</a>
+    <a class="sec" href="https://agrosyntese.com.br/o-que-e-frac">FRAC</a>
+    <a class="sec" href="https://agrosyntese.com.br/o-que-e-irac">IRAC</a>
+    <a class="sec" href="https://agrosyntese.com.br/o-que-e-hrac">HRAC</a>
+  </div>
+  <p class="fonte">Fontes: tabelas de modo de ação do FRAC, do IRAC e do HRAC (versões vigentes).</p>
+</section>
+
+<section id="resistencia">
+  <div class="rotulo">Manejo</div>
+  <h2>Resistência funciona <em>como uma peneira</em></h2>
+  <ul>
+    <li><strong>A resistência não nasce da aplicação: ela é selecionada.</strong> A população já tem alguns indivíduos que sobrevivem. Repetir o mesmo modo de ação mata os outros e deixa esses se multiplicarem.</li>
+    <li><strong>Rodar e associar grupos</strong> diferentes, usar a dose da bula e combinar com o manejo cultural reduz essa seleção.</li>
+    <li><strong>Planta sobrevivente depois da aplicação</strong> não é prova de resistência: confira espécie, fase, condição da aplicação e o histórico de grupos da área.</li>
+  </ul>
+  <div class="links">
+    <a href="https://agrosyntese.com.br/manejo-de-resistencia">Guia de manejo de resistência</a>
+  </div>
+  <p class="fonte">Fontes: FRAC, IRAC e HRAC (diretrizes de manejo de resistência).</p>
+</section>
+
+<section class="chamada" id="teste">
+  <div class="rotulo">AgroSyntese</div>
+  <h2>Antes de fechar a recomendação, veja <em>o que você está repetindo</em></h2>
+  <p>Pesquise por cultura e alvo e veja os produtos registrados no Agrofit (MAPA), com o grupo FRAC, IRAC ou HRAC de cada ingrediente ativo.</p>
+  <a class="botao" href="https://agrosyntese.com.br">Teste grátis de 3 dias</a>
+</section>
+</main>
+
+<footer>
+  <p>Conteúdo educativo. Pro seu caso, consulte o agrônomo que acompanha sua área e siga a bula.</p>
+  <p class="slogan">menos busca, <em>Mais Colheita</em>.</p>
+  <p>Victor Galvão, Engenheiro Agrônomo · <a href="https://www.instagram.com/agrosyntese/">@agrosyntese</a> · Atualizado em 9/12/2026</p>
+</footer>
+
+</body>
+</html>
