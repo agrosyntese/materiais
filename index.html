@@ -208,7 +208,7 @@
 
 <script>
   // Link com tema (#ferrugem etc.): as fontes chegam depois do salto e empurram o texto; salta de novo quando tudo carrega.
-  function irAoTema(){ var id=decodeURIComponent(location.hash.slice(1)); var e=id && document.getElementById(id); if(e) e.scrollIntoView(); }
+  function irAoTema(){ var id=decodeURIComponent(location.hash.slice(1)); var e=id && document.getElementById(id); if(e) e.scrollIntoView({behavior:'instant'}); }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(irAoTema);
   window.addEventListener('load', irAoTema);
 </script>
