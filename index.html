@@ -206,5 +206,11 @@
   <p>Victor Galvão, Engenheiro Agrônomo · <a href="https://www.instagram.com/agrosyntese/">@agrosyntese</a> · Atualizado em 9/12/2026</p>
 </footer>
 
+<script>
+  // Link com tema (#ferrugem etc.): as fontes chegam depois do salto e empurram o texto; salta de novo quando tudo carrega.
+  function irAoTema(){ var id=decodeURIComponent(location.hash.slice(1)); var e=id && document.getElementById(id); if(e) e.scrollIntoView(); }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(irAoTema);
+  window.addEventListener('load', irAoTema);
+</script>
 </body>
 </html>
